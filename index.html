@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nika Maisuradze">
+    <link rel="stylesheet" href="./styles/style.css">
+    <!-- <link rel="icon" href="./images/"> -->
+    <title>Shekvetis Forma  </title>
+</head>
+<body class="flex index">
+    <header>
+        <h1>შეუკვეთე პროდუქტი დღესვე</h1>
+    </header>
+    <main>
+        <form action="success.html">
+            <input type="text" name="firstName" id="firstName" placeholder="სახელი">
+            <input type="text" name="lastname" id="lastname" placeholder="გვარი">
+            <input type="tel" name="phoneNumber" id="phoneNumber" placeholder="ტელეფონის ნომერი" required>
+            <label for="address">გთხოვთ მიუთითოთ ზუსტი მისამართი</label>
+            <textarea name="address" id="address" required></textarea>
+            <p>აირჩიეთ გადახდის მეთოდი</p>
+            <div class="flex payment">
+                <div>
+                    <input type="checkbox" name="card" id="card">
+                    <label for="card">ბარათით გადახდა</label>
+                </div>
+                <div>
+                    <input type="checkbox" name="cash" id="cash">
+                    <label for="cash">ქეშით გადახდა</label>
+                </div>
+            </div>
+            <input type="submit" value="შეკვეთის გაფორმება">
+        </form>
+    </main>
+</body>
+</html>
